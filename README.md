@@ -34,7 +34,7 @@ python3 -m http.server 8080
 
 ## Deploy
 
-Deploy ขึ้น Cloudflare Pages, GitHub Pages, Vercel หรือ Netlify ได้เลยโดยไม่ต้องตั้งค่า build command (ใช้ root directory):
+Deploy ขึ้น Cloudflare Pages, GitHub Pages, Vercel หรือ Netlify ได้โดยไม่ต้องตั้งค่า build command (ใช้ root directory):
 
 ```bash
 npx wrangler pages deploy . --project-name=railway-km-map
